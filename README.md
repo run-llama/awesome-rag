@@ -60,6 +60,8 @@
 
 ### Evaluation
 
+- [EmbedGuard](https://github.com/neerazz/embedguard) - Cross-layer detection and provenance attestation for adversarial embedding attacks in RAG systems. ([paper DOI](https://doi.org/10.22399/ijcesen.4869))
+
 ### Agents/Tools
 
 ### Survey Papers
