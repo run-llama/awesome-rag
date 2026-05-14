@@ -62,6 +62,8 @@
 
 ### Agents/Tools
 
+- [Dakera](https://github.com/dakera-ai/dakera-deploy) - Persistent memory layer for AI agents with hybrid BM25 + vector retrieval, temporal reasoning, and native LlamaIndex integration. Cross-session recall with importance-weighted memory decay for production RAG pipelines.
+
 ### Survey Papers
 
 - [Retrieval-Augmented Generation for Large Language Models: A Survey](./papers/rag-survey.md) - This survey paper examines Retrieval-Augmented Generation (RAG) in Large Language Models, discussing three paradigms—Naive, Advanced, and Modular RAG—and their key components. It evaluates RAG's impact on accuracy, hallucination reduction, and knowledge updates, also suggesting future research directions for enhancing RAG's effectiveness and scalability. (Yunfan Gao, et al. 2023)
