@@ -62,6 +62,8 @@
 
 ### Agents/Tools
 
+- [TWZRD Agent Intel](https://intel.twzrd.xyz): Trust-scoring MCP server for x402 agents on Solana. Free preflight checks + signed trust receipts via USDC micropayment. MCP endpoint: https://intel.twzrd.xyz/mcp
+
 ### Survey Papers
 
 - [Retrieval-Augmented Generation for Large Language Models: A Survey](./papers/rag-survey.md) - This survey paper examines Retrieval-Augmented Generation (RAG) in Large Language Models, discussing three paradigms—Naive, Advanced, and Modular RAG—and their key components. It evaluates RAG's impact on accuracy, hallucination reduction, and knowledge updates, also suggesting future research directions for enhancing RAG's effectiveness and scalability. (Yunfan Gao, et al. 2023)
